@@ -30,6 +30,7 @@ const bridesmaids = [
   'Maribeth Tan',
   'Jasmin Malacura',
   'Glyza Mae Casquejo',
+  'Ma. Ruchen Malacura',
 ];
 
 const bridesmen = [
@@ -189,10 +190,9 @@ export default function Entourage() {
               <GoldDivider />
 
               {/* Little Attendants */}
-              <div className="grid grid-cols-2 gap-4 max-w-xs mx-auto mt-6">
+              <div className="flex justify-center gap-8 max-w-xs mx-auto mt-6">
                 {[
                   { role: 'Ring Bearer', name: 'Ruel Malacura Jr.' },
-                  { role: 'Little Bridesmaid', name: 'Ma. Ruchen Malacura' },
                 ].map(({ role, name }) => (
                   <div key={role} className="text-center">
                     <p className="text-[9px] tracking-[0.25em] uppercase font-medium font-poppins mb-1" style={{ color: '#A8927A' }}>
