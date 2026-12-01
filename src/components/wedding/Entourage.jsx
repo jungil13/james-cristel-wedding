@@ -6,14 +6,16 @@ import { GoldBorderFrame, GoldDivider, FloralCornerAccents, SectionHeader } from
 const principalSponsors = [
   [
     'Engr. Cesar Jr. Malacura',
+    '&',
     'Mrs. Florita Malacura',
   ],
   [
     'Mr. Felix Jr. Gerona',
+    '&',
     'Mrs. Joanne Gerona',
   ],
   [
-    'Ma. Joselyn Echavia',
+    'Mrs. Ma. Joselyn Echavia',
   ],
 ];
 
@@ -156,11 +158,17 @@ export default function Entourage() {
                       color: '#3D2B1A',
                     }}
                   >
-                    {pair.map((person) => (
-                      <p key={person} className="leading-snug">
-                        {person}
-                      </p>
-                    ))}
+                    {pair.map((person) =>
+                      person === '&' ? (
+                        <p key="amp" className="font-script text-lg text-gold leading-none">
+                          &amp;
+                        </p>
+                      ) : (
+                        <p key={person} className="leading-snug">
+                          {person}
+                        </p>
+                      )
+                    )}
                   </div>
                 ))}
               </div>
