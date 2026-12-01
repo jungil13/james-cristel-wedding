@@ -53,9 +53,9 @@ export default function WeddingDetails() {
                 <div className="space-y-1.5 text-sm font-poppins" style={{ color: '#6B5840' }}>
                   <div className="flex items-center gap-2">
                     <Clock className="w-4 h-4 text-gold" />
-                    <span className="font-light">2:45 PM – 9:00 PM</span>
+                    <span className="font-light">2:00 PM – 9:00 PM</span>
                   </div>
-                  <p className="text-xs" style={{ color: '#A8927A' }}>Ceremony begins promptly at 3:30 PM</p>
+                  <p className="text-xs" style={{ color: '#A8927A' }}>Ceremony begins promptly at 3:00 PM</p>
                 </div>
               </div>
               <div className="mt-6 pt-5 border-t" style={{ borderColor: 'rgba(200,168,75,0.25)' }}>
