@@ -7,12 +7,12 @@ export default function DressCode() {
   const [lightboxImage, setLightboxImage] = useState(null);
 
   const paletteSwatches = [
-    { name: 'Espresso',  hex: '#3D2B1A' },
-    { name: 'Brown',     hex: '#6B5028' },
-    { name: 'Mocha',     hex: '#8A7260' },
-    { name: 'Beige',     hex: '#C8A878' },
+    { name: 'Espresso', hex: '#3D2B1A' },
+    { name: 'Brown', hex: '#6B5028' },
+    { name: 'Mocha', hex: '#8A7260' },
+    { name: 'Beige', hex: '#C8A878' },
     { name: 'Champagne', hex: '#E8D5A8' },
-    { name: 'Gold',      hex: '#C8A84B' },
+    { name: 'Gold', hex: '#C8A84B' },
   ];
 
   const attireBoards = [
@@ -91,11 +91,11 @@ export default function DressCode() {
         {/* Filter Tabs */}
         <div className="flex flex-wrap items-center justify-center gap-2 mb-10">
           {[
-            { id: 'all',       label: 'All Guides' },
-            { id: 'ladies',    label: 'Female Guests' },
+            { id: 'all', label: 'All Guides' },
+            { id: 'ladies', label: 'Female Guests' },
             { id: 'gentlemen', label: 'Male Guests' },
-            { id: 'ninang',    label: 'Ninang' },
-            { id: 'ninong',    label: 'Ninong' },
+            { id: 'ninang', label: 'Ninang' },
+            { id: 'ninong', label: 'Ninong' },
           ].map((tab) => (
             <button
               key={tab.id}
@@ -193,7 +193,8 @@ export default function DressCode() {
               A Note on Gifts
             </h4>
             <p className="text-xs sm:text-sm font-light leading-relaxed font-poppins" style={{ color: '#6B5840' }}>
-              Your presence, prayers, and laughter together are the greatest gifts we could ever ask for. No monetary gifts are needed — just come, celebrate, and share in our joy as we begin our journey together. We can't wait to laugh and make beautiful memories with you.
+              Your presence, prayers, and love mean more to us than words can express. As we begin this beautiful journey together, we simply wish to celebrate, laugh, and create
+              cherished memories with the people who mean the most to us. We look forward to sharing this special day with you!
             </p>
           </div>
         </GoldBorderFrame>
