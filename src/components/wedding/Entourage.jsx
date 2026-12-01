@@ -5,7 +5,7 @@ import { GoldBorderFrame, GoldDivider, FloralCornerAccents, SectionHeader } from
 // ─── DATA ───────────────────────────────────────────────────────────────
 const principalSponsors = [
   [
-    'Mr. Cesar Jr. Malacura',
+    'Engr. Cesar Jr. Malacura',
     'Mrs. Florita Malacura',
   ],
   [
@@ -13,24 +13,31 @@ const principalSponsors = [
     'Mrs. Joanne Gerona',
   ],
   [
-    'Mr. Sofonias Malacura',
-    'Mrs. Valisity LaMettery',
+    'Ma. Joselyn Echavia',
   ],
+];
+
+const bestMan = [
+  'Kent Brylle Ybañez',
 ];
 
 const groomsmen = [
   'Jake Inoc',
   'Jayson Inoc',
   'Edeson Malacura',
-  'Kent Brylle Ybañez',
   'Mike Espejo',
+  'Josiah Acosta Linao',
+];
+
+const maidOfHonor = [
+  'Glyza Mae Casquejo',
 ];
 
 const bridesmaids = [
   'Maribeth Tan',
   'Jasmin Malacura',
-  'Glyza Mae Casquejo',
   'Ma. Ruchen Malacura',
+  'Clinny Siclot',
 ];
 
 const bridesmen = [
@@ -176,14 +183,16 @@ export default function Entourage() {
           <GoldBorderFrame className="rounded-2xl" innerPad={false} data-aos="fade-up" data-aos-delay="150">
             <div className="p-6 sm:p-10">
 
-              {/* Groomsmen + Bridesmaids side by side */}
+              {/* Best Man + Groomsmen / Maid of Honor + Bridesmaids + Bridesmen side by side */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-8">
-                <PartyColumn title="Groomsmen" names={groomsmen} />
-                <div>
+                <div className="space-y-6">
+                  <PartyColumn title="Best Man" names={bestMan} />
+                  <PartyColumn title="Groomsmen" names={groomsmen} />
+                </div>
+                <div className="space-y-6">
+                  <PartyColumn title="Maid of Honor" names={maidOfHonor} />
                   <PartyColumn title="Bridesmaids" names={bridesmaids} />
-                  <div className="mt-6">
-                    <PartyColumn title="Bridesmen" names={bridesmen} />
-                  </div>
+                  <PartyColumn title="Bridesmen" names={bridesmen} />
                 </div>
               </div>
 
