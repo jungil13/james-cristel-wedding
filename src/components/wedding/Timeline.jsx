@@ -1,14 +1,15 @@
 import React from 'react';
-import { Users, Heart, Camera, Wine, Sparkles, Moon, Clock } from 'lucide-react';
+import { Users, Heart, Camera, Wine, PartyPopper, Sparkles, Moon, Clock } from 'lucide-react';
 import { GoldDivider, FloralCornerAccents, SectionHeader } from './GoldBorder';
 
 const events = [
-  { time: '2:00 PM – 2:45 PM', title: 'Guest Arrival & Seating', desc: 'Welcome refreshments and pre-ceremony seating as guests gather.', Icon: Users },
-  { time: '3:00 PM', title: 'Ceremony Begins', desc: 'The sacred marriage rites and Worship to God.', Icon: Heart, highlight: true },
-  { time: '4:00 PM', title: 'Portraits & Congratulations', desc: 'Family photography, congratulations, and couple sunset portraits.', Icon: Camera },
-  { time: '5:30 PM', title: 'Cocktail Hour', desc: "Guests move to the reception garden for hors d'oeuvres, signature drinks, and a magical sparkler send-off celebration.", Icon: Wine },
-  { time: '6:00 PM', title: 'Reception & Party Begins', desc: 'Grand entrance of the newlyweds, dinner banquet, speeches, and dances.', Icon: Sparkles, highlight: true },
-  { time: '9:00 PM', title: 'Reception Concludes', desc: 'A graceful farewell as the evening comes to a beautiful close.', Icon: Moon },
+  { time: '3:45–4:20 PM', title: 'Guest Arrival & Seating', desc: 'Welcome refreshments and pre-ceremony seating as guests gather.', Icon: Users },
+  { time: '4:30 PM', title: 'Ceremony Begins', desc: 'The sacred marriage rites and worship to God.', Icon: Heart, highlight: true },
+  { time: '5:15 PM', title: 'Portraits & Congratulations', desc: 'Family photography, heartfelt congratulations, and couple portraits.', Icon: Camera },
+  { time: '6:00 PM', title: 'Cocktail Hour', desc: "Guests enjoy hors d'oeuvres, signature drinks, and a relaxing gathering.", Icon: Wine },
+  { time: '6:30 PM', title: 'Reception & Party Begins', desc: 'Grand entrance of the newlyweds, dinner banquet, speeches, and dances.', Icon: PartyPopper, highlight: true },
+  { time: '9:30 PM', title: 'Final Celebration & Sparkler Send-Off', desc: 'A magical evening of celebration, sparklers, and unforgettable memories.', Icon: Sparkles },
+  { time: '10:00 PM', title: 'Wedding Celebration Concludes', desc: 'A beautiful farewell as the evening comes to a close.', Icon: Moon },
 ];
 
 export default function Timeline() {
@@ -29,11 +30,10 @@ export default function Timeline() {
 
               {/* Node */}
               <div
-                className={`absolute -left-[29px] sm:-left-[37px] top-1 w-8 h-8 rounded-full border-2 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 shadow-sm ${
-                  ev.highlight
+                className={`absolute -left-[29px] sm:-left-[37px] top-1 w-8 h-8 rounded-full border-2 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 shadow-sm ${ev.highlight
                     ? 'border-weddingBrown'
                     : 'border-gold/60'
-                }`}
+                  }`}
                 style={ev.highlight
                   ? { background: 'linear-gradient(135deg,#C8A84B,#A88830)', color: '#FFFDF6' }
                   : { background: 'linear-gradient(135deg,#FFFDF6,#F0E2C4)', color: '#C8A84B' }}
