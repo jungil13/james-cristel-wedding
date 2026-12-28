@@ -28,7 +28,6 @@ const groomsmen = [
   'Jayson Inoc',
   'Edeson Malacura',
   'Mike Espejo',
-  'Josiah Acosta Linao',
 ];
 
 const maidOfHonor = [
@@ -39,7 +38,6 @@ const bridesmaids = [
   'Maribeth Tan',
   'Jasmin Malacura',
   'Ma. Ruchen Malacura',
-  'Clinny Siclot',
 ];
 
 const bridesmen = [
