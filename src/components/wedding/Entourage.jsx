@@ -14,6 +14,11 @@ const principalSponsors = [
     '&',
     'Mrs. Joanne Gerona',
   ],
+    [
+    'Mr. Larry Gelasque',
+    '&',
+    'Mrs. Michelle Gelasque',
+  ],
   [
     'Mrs. Ma. Joselyn Echavia',
   ],
